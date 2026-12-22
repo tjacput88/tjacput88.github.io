@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老攻在外当零猫猫虫_耽美竹马同居日常_零猫猫虫设定解析</title>
+<meta name="description" content="老攻在外当零猫猫虫，专注耽美竹马同居日常与零猫猫虫设定解析，收录角色卡、名场面、同人短篇与读者讨论，每日更新双男主相处细节。">
+<meta name="keywords" content="老攻在外当零猫猫虫,零猫猫虫,耽美竹马,同居日常,双男主">
+<link rel="canonical" href="https://www.lingmaomaochong.example/">
+<meta property="og:title" content="老攻在外当零猫猫虫｜耽美竹马同居日常">
+<meta property="og:description" content="零猫猫虫设定的双男主日常档案站，收录角色卡、名场面、短篇与读者讨论。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-2:#6c7fff;
+  --brand-soft:#e8ecff;
+  --accent:#ff8a3d;
+  --accent-soft:#fff1e6;
+  --ink:#141a2e;
+  --ink-2:#3b4461;
+  --muted:#68718f;
+  --line:#dfe3f2;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(28,40,90,.08);
+  --shadow-hover:0 14px 40px rgba(28,40,90,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700;}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ===== 顶部 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  color:var(--brand);flex:0 0 auto;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(59,91,219,.35);
+}
+.logo span.brand-text{color:var(--ink);}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.2rem;flex-wrap:wrap;}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand);}
+.nav a.active{color:#fff;}
+.nav a.active{background:var(--brand);}
+.search-box{position:relative;flex:0 1 220px;}
+.search-box input{
+  width:100%;padding:.5rem .8rem .5rem 2rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px var(--brand-soft);outline:none;}
+.search-box::before{
+  content:"🔍";position:absolute;left:.6rem;top:50%;transform:translateY(-50%);
+  font-size:.82rem;opacity:.55;
+}
+
+/* ===== 英雄区 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1f2a63 0%,#3b5bdb 48%,#6c7fff 100%);
+  color:#fff;padding:4.2rem 0 4.4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(ellipse at center,rgba(255,255,255,.16),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.01em;margin-bottom:.8rem;}
+.hero h1 em{font-style:normal;color:#ffd18a;}
+.hero .lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:#dfe4ff;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#3a1d05;box-shadow:0 8px 22px rgba(255,138,61,.34);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,138,61,.44);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.38);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1.1rem;backdrop-filter:blur(8px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;}
+.hero-card .cap{margin-top:.8rem;font-size:.85rem;color:#dbe1ff;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stats div{font-size:.85rem;color:#cfd6ff;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;}
+
+/* ===== 通用区块 ===== */
+section{padding:3.4rem 0;}
+.section-head{margin-bottom:1.8rem;max-width:46em;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-soft);padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);}
+.section-head p{color:var(--muted);margin-top:.6rem;font-size:.96rem;}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.2rem;}
+.g-3{grid-template-columns:repeat(3,1fr);}
+.g-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c5cdf5;}
+.card h3{font-size:1.05rem;margin-bottom:.45rem;}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0;}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);padding:.2rem .6rem;border-radius:999px;margin-bottom:.8rem;
+}
+.thumb{border-radius:12px;overflow:hidden;margin-bottom:.9rem;background:var(--brand-soft);}
+.thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .thumb img{transform:scale(1.05);}
+
+/* ===== 筛选标签 ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* ===== 角色档案 ===== */
+.profile-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.profile-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:grid;grid-template-columns:150px 1fr;
+  transition:transform .22s,box-shadow .22s;
+}
+.profile-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.profile-card img{width:100%;height:100%;object-fit:cover;min-height:190px;}
+.profile-body{padding:1.1rem 1.2rem;}
+.profile-body .role{font-size:.78rem;font-weight:700;color:var(--brand);letter-spacing:.08em;}
+.profile-body h3{font-size:1.12rem;margin:.3rem 0 .5rem;}
+.profile-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.8rem;}
+.meta{display:flex;gap:.4rem;flex-wrap:wrap;}
+.meta span{font-size:.76rem;background:var(--accent-soft);color:#a04a12;padding:.18rem .55rem;border-radius:8px;}
+
+/* ===== 名场面列表（包含点赞/收藏） ===== */
+.scene-list{display:grid;gap:1rem;}
+.scene{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;box-shadow:var(--shadow);
+  transition:box-shadow .22s,border-color .22s,transform .22s;
+}
+.scene:hover{box-shadow:var(--shadow-hover);border-color:#c5cdf5;transform:translateY(-3px);}
+.scene-top{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin-bottom:.5rem;}
+.scene-top h3{font-size:1.02rem;}
+.scene-top .num{
+  width:28px;height:28px;border-radius:9px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.82rem;flex:0 0 auto;
+}
+.scene p{font-size:.93rem;color:var(--ink-2);margin-bottom:.85rem;}
+.scene-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;cursor:pointer;
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft);}
+.act.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:#a04a12;}
+.act.copy{background:#f2f4ff;}
+
+/* ===== 时间线 ===== */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed #c8d0ef;}
+.timeline li{position:relative;padding-bottom:1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.98rem;top:.42rem;
+  width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.05em;}
+.timeline h3{font-size:1rem;margin:.2rem 0 .35rem;}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;transition:border-color .2s;
+}
+.faq-item.open{border-color:#c5cdf5;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .ic{color:var(--brand);font-size:1.1rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.1rem 1.05rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* ===== 订阅 / 投稿 ===== */
+.cta-panel{
+  background:linear-gradient(120deg,#1f2a63,#3b5bdb);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.1fr .9fr;
+  gap:2rem;align-items:center;box-shadow:0 18px 50px rgba(31,42,99,.3);
+}
+.cta-panel h2{font-size:clamp(1.25rem,2.4vw,1.7rem);margin-bottom:.6rem;}
+.cta-panel p{color:#dfe4ff;font-size:.95rem;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.cta-form input{
+  flex:1 1 220px;padding:.7rem .9rem;border-radius:11px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.93rem;
+}
+.cta-form input::placeholder{color:#c9d1ff;}
+.cta-form input:focus{outline:none;border-color:#ffd18a;box-shadow:0 0 0 3px rgba(255,209,138,.28);}
+.cta-form button{
+  padding:.7rem 1.3rem;border-radius:11px;border:none;cursor:pointer;
+  background:#ffd18a;color:#3a1d05;font-weight:800;font-size:.93rem;
+  transition:transform .18s,box-shadow .18s;
+}
+.cta-form button:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,209,138,.4);}
+.form-hint{font-size:.82rem;color:#ffd18a;min-height:1.3em;margin-top:.5rem;}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#141a2e;color:#b9c1dd;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.site-footer a{font-size:.88rem;color:#b9c1dd;transition:color .2s;}
+.site-footer a:hover{color:#ffd18a;}
+.site-footer li{margin-bottom:.35rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ===== 悬浮按钮 / Toast ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(59,91,219,.4);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,16px);
+  background:#141a2e;color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.86rem;z-index:90;opacity:0;visibility:hidden;transition:all .28s;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .g-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-panel{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.7rem 4vw 1rem;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.1rem;}
+  .nav a{padding:.6rem .7rem;}
+  .search-box{flex:1 1 100%;order:5;margin-top:.5rem;}
+  .header-bar{flex-wrap:wrap;align-items:center;position:relative;}
+  section{padding:2.4rem 0;}
+  .g-3,.g-2{grid-template-columns:1fr;}
+  .profile-grid{grid-template-columns:1fr;}
+  .profile-card{grid-template-columns:1fr;}
+  .profile-card img{height:170px;min-height:0;}
+  .cta-panel{padding:1.5rem;}
+  .hero{padding:2.8rem 0 3rem;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (max-width:480px){
+  .logo{font-size:.95rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"老攻在外当零猫猫虫",
+  "alternateName":"零猫猫虫日常档案",
+  "url":"https://www.lingmaomaochong.example/",
+  "description":"老攻在外当零猫猫虫，专注耽美竹马同居日常与零猫猫虫设定解析，收录角色卡、名场面、同人短篇与读者讨论。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"零猫猫虫日常档案",
+    "url":"https://www.lingmaomaochong.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.lingmaomaochong.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="老攻在外当零猫猫虫 首页">
+      <span class="logo-mark" aria-hidden="true">猫</span>
+      <span class="brand-text">老攻在外当零猫猫虫</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 目录</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">设定缘起</a></li>
+        <li><a href="#roles">角色档案</a></li>
+        <li><a href="#scenes">名场面</a></li>
+        <li><a href="#timeline">连载时间轴</a></li>
+        <li><a href="#notes">双人笔记</a></li>
+        <li><a href="#faq">读者问答</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索设定、角色、名场面" aria-label="站内搜索">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>老攻在外当<em>零猫猫虫</em>，回家才肯黏人</h1>
+        <p class="lead">一组关于竹马同居与身份反差的日常记录：白天的他是街坊眼里沉默寡言的高冷邻居，夜里却会变成一只赖在沙发上不挪窝的零猫猫虫。我们把零猫猫虫的设定、名场面和相处细节整理成可以翻阅的日常档案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#roles">查看角色档案</a>
+          <a class="btn btn-ghost" href="#scenes">翻阅名场面</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>126</strong>条相处细节</div>
+          <div><strong>38</strong>段零猫猫虫短篇</div>
+          <div><strong>2026-12</strong>最近更新</div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=70" alt="夜里蜷在沙发上像零猫猫虫一样的猫咪与暖色台灯" loading="eager">
+        <figcaption class="cap">“老攻在外当零猫猫虫”的第一条日常：把外套脱在玄关，把自己缩进沙发角落。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 设定缘起 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">设定缘起</span>
+        <h2>零猫猫虫到底是什么</h2>
+        <p>在耽美竹马的语境里，零猫猫虫指那种在外保持距离、回家立刻放下防备的双男主相处状态。它不指向具体物种，而是一种可被反复书写的日常质感。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <span class="tag">身份反差</span>
+          <h3>外面是“万能邻居”，家里是“瘫软宠物”</h3>
+          <p>老攻在外当零猫猫虫的核心看点，是同一具身体在两套规则之间切换。上班路上拎着两份早餐帮人扶门，回家头一件事却是把下巴搁在对方肩上。外部的可靠与内部的黏人彼此拉扯，构成了这个设定最耐读的张力。</p>
+        </article>
+        <article class="card">
+          <span class="tag">双人节奏</span>
+          <h3>零猫猫虫不是撒娇，是安全感的外化</h3>
+          <p>我们把零猫猫虫理解为一种被允许的退行：只有在确定不会被推开的人面前，才肯把姿态放低。于是所有剧情都绕着“谁先松手”“谁替谁留灯”这类小事推进，不靠冲突堆情绪，靠细节攒温度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">日常质感</span>
+          <h3>同居日常为何适合零猫猫虫设定</h3>
+          <p>同居把时间切碎成早晨、通勤、晚饭、睡前几段。零猫猫虫的设定天然适合填进这些缝隙：拖鞋摆反、冰箱上贴着便签、阳台上晒的两件衬衫。耽美竹马的熟悉感让这些碎屑不需要解释就能被读懂。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 角色档案 -->
+  <section id="roles">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">角色档案</span>
+        <h2>双男主档案：白天与夜晚的两种形态</h2>
+        <p>两份档案互为注释。阅读顺序建议先看“在外”，再看“在家”，零猫猫虫的反差才会完整落地。</p>
+      </div>
+      <div class="profile-grid">
+        <article class="profile-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=70" alt="高冷邻居形象的短发青年侧脸剧照" loading="lazy">
+          <div class="profile-body">
+            <span class="role">在外形态 · 老攻</span>
+            <h3>沈砚舟</h3>
+            <p>三十岁，建筑设计事务所合伙人。出门衣领永远扣到最上一颗，说话短句为主。邻居眼里是那种从不八卦、顺手帮人搬重物的好脾气男人。只有回到两人的屋子，他才会同意把称呼换成叠字，把外套扔在沙发扶手上不管。</p>
+            <div class="meta">
+              <span>宜：沉默</span>
+              <span>忌：被拆穿</span>
+              <span>关键词：零猫猫虫</span>
+            </div>
+          </div>
+        </article>
+        <article class="profile-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=70" alt="居家形象的青年男子在厨房窗前微笑" loading="lazy">
+          <div class="profile-body">
+            <span class="role">在家形态 · 竹马</span>
+            <h3>言夏</h3>
+            <p>二十八岁，自由插画师，作息混乱但记得住对方每天喝几杯咖啡。他是零猫猫虫的收留者也是共犯：清楚沈砚舟在外面有多克制，所以在家从不催他说话，只把毯子往人身上一盖，顺手调低窗帘。</p>
+            <div class="meta">
+              <span>宜：留灯</span>
+              <span>忌：追问</span>
+              <span>关键词：耽美竹马</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 名场面 -->
+  <section id="scenes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">名场面</span>
+        <h2>零猫猫虫名场面：可筛选的日常切片</h2>
+        <p>按分类查看，或直接在上方搜索框输入关键词。每条都可点赞与收藏，状态会保存在当前会话中。</p>
+      </div>
+      <div class="filters" role="tablist" aria-label="名场面分类">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="morning" role="tab" aria-selected="false">清晨</button>
+        <button class="chip" data-filter="night" role="tab" aria-selected="false">深夜</button>
+        <button class="chip" data-filter="away" role="tab" aria-selected="false">在外</button>
+        <button class="chip" data-filter="home" role="tab" aria-selected="false">在家</button>
+      </div>
+      <div class="scene-list" id="sceneList">
+
+        <article class="scene" data-cat="away morning" data-text="电梯 领带 邻居 早餐">
+          <div class="scene-top"><span class="num">01</span><h3>电梯里的最后一道折痕</h3></div>
+          <p>早上七点四十，沈砚舟在电梯里替人按着门，领带打得一丝不苟。言夏站在角落，看他把“早上好”说成干净利落的四个字，忽然觉得老攻在外当零猫猫虫这件事，从第一道折痕就开始了。</p>
+          <div class="scene-actions">
+            <button class="act like" type="button">♥ 点赞 <span class="n">128</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="home night" data-text="沙发 毯子 台灯 猫">
+          <div class="scene-top"><span class="num">02</span><h3>沙发角落的固定床位</h3></div>
+          <p>玄关灯一亮，沈砚舟的角色就切换了。他把肩膀卸下来，整个人往沙发右侧一陷，像一只把尾巴收好的零猫猫虫。言夏不用问今天顺不顺利，只要把毯子递过去，剩下的都由沉默自己说完。</p>
+          <div class="scene-actions">
+            <button class="act like" type="button">♥ 点赞 <span class="n">214</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="morning home" data-text="早餐 便当 冰箱 便签">
+          <div class="scene-top"><span class="num">03</span><h3>冰箱门上的第三张便签</h3></div>
+          <p>言夏的习惯是把话写在便签上贴冰箱门。第三张写着“粥在锅里，别只喝咖啡”。沈砚舟在外谈方案时严肃得没人敢打断，回家却会对着那张纸愣两秒，然后把它揭下来折好放进口袋。</p>
+          <div class="scene-actions">
+            <button class="act like" type="button">♥ 点赞 <span class="n">176</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="away night" data-text="加班 雨 出租车 伞">
+          <div class="scene-top"><span class="num">04</span><h3>雨夜加班后的两把伞</h3></div>
+          <p>事务所临时改图，沈砚舟在楼下等到最后一盏灯灭。言夏发消息说别等，他回了一个“嗯”却还是站着。见面时两把伞都没撑开，耽美竹马之间那种笨拙的僵持，反而比任何表白都清楚。</p>
+          <div class="scene-actions">
+            <button class="act like" type="button">♥ 点赞 <span class="n">143</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="home night" data-text="观影 抱枕 熄灯 认输">
+          <div class="scene-top"><span class="num">05</span><h3>看老电影看到一半的认输</h3></div>
+          <p>客厅投影放着黑白老片。零猫猫虫在沙发缝里蜷成一团，中途把自己挪到言夏肩上，屏幕的光把他的睫毛照得很浅。言夏没换姿势，只在片尾字幕起来时才小声说：下次还可以这样。</p>
+          <div class="scene-actions">
+            <button class="act like" type="button">♥ 点赞 <span class="n">189</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="away morning" data-text="加班 电话 会议 声音">
+          <div class="scene-top"><span class="num">06</span><h3>会议间隙那通三秒的电话</h3></div>
+          <p>客户会议中场休息，沈砚舟走到走廊尽头拨通电话，只问了一句“吃了吗”。言夏在画稿前面答“吃了”，两个人都沉默了三秒才挂掉。老攻在外当零猫猫虫的分寸感，就在这三秒里。</p>
+          <div class="scene-actions">
+            <button class="act like" type="button">♥ 点赞 <span class="n">97</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="home morning" data-text="阳台 晾衣 衬衫 清晨">
+          <div class="scene-top"><span class="num">07</span><h3>阳台上并排的两件衬衫</h3></div>
+          <p>周末早晨的阳台晾着两件尺寸不同的白色衬衫，风一过会轻轻碰到一起。言夏在下面调画板，沈砚舟靠在门框上看他，不说话。同居日常里最安静的段落，反而最像零猫猫虫会待的位置。</p>
+          <div class="scene-actions">
+            <button class="act like" type="button">♥ 点赞 <span class="n">162</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="away home night" data-text="邻居 误会 晚饭 解释">
+          <div class="scene-top"><span class="num">08</span><h3>邻居的随口一问</h3></div>
+          <p>楼下阿姨问“家里那位怎么总不见出来”，沈砚舟答得很淡。可回到屋里他第一次把窗帘拉严，问了句“我是不是显得太难接近”。言夏摇头，说你只是把软的那面留在门里，这没什么不好。</p>
+          <div class="scene-actions">
+            <button class="act like" type="button">♥ 点赞 <span class="n">231</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p id="sceneEmpty" style="display:none;color:var(--muted);font-size:.92rem;text-align:center;padding:1rem 0;">没有匹配的名场面，换个关键词试试，例如“沙发”“清晨”“阳台”。</p>
+    </div>
+  </section>
+
+  <!-- 时间轴 -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">连载时间轴</span>
+        <h2>零猫猫虫设定的更新脉络</h2>
+        <p>从最初的单场景速写，到系列化的同居日常记录，这条脉络解释了设定是怎么长出来的。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time>2025 年 11 月</time>
+          <h3>第一张角色卡：在外面闭嘴，回家才开口</h3>
+          <p>最初只有一句设定——一个在外面话极少的男人，回家会把自己的重量交给另一个人。零猫猫虫的概念由这个动作补全，从此成为这条线的底色。</p>
+        </li>
+        <li>
+          <time>2026 年 3 月</time>
+          <h3>同居日常成形：时间被切碎之后</h3>
+          <p>加入双男主同居的日常结构后，故事从单点扩成一天。清晨的电梯、午后的会议间隙、深夜的沙发角落开始彼此呼应，耽美竹马的熟悉感被写成一种背景音。</p>
+        </li>
+        <li>
+          <time>2026 年 8 月</time>
+          <h3>补上“在外”的一侧</h3>
+          <p>为了让老攻在外当零猫猫虫这个标题立住，特意为外部世界写了完整的行为规范：怎么按电梯、怎么回客户消息、怎么对邻居客气。反差不够，零猫猫虫就只剩黏人。</p>
+        </li>
+        <li>
+          <time>2026 年 12 月</time>
+          <h3>读者共创名场面集</h3>
+          <p>页面上的名场面清单来自读者投稿与整理，按清晨、深夜、在外、在家四类归档。每一条都可以点赞与收藏，作为后续短篇的素材池持续扩充。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 双人笔记 -->
+  <section id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">双人笔记</span>
+        <h2>关于零猫猫虫的三段写作笔记</h2>
+        <p>这几段笔记解释了设定背后的取舍：为什么克制比热烈更适合这个标题，为什么日常细节比事件推动更有效。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card">
+          <span class="tag">第一则</span>
+          <h3>反差要能被验证，而不是被宣告</h3>
+          <p>老攻在外当零猫猫虫这个标题自带假设，写作时要避免直接解释。更有效的做法是给“在外”与“在家”各设一套具体行为：在外面把外套扣好、把话说完；在家把外套丢下、把话留白。读者自己完成对照，设定才算成立。因此名场面清单里，电梯、会议室、玄关、沙发的出现频率最高。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第二则</span>
+          <h3>零猫猫虫的黏人是退行，不是撒娇</h3>
+          <p>两者区别在于主动与被动。撒娇是向外索取反应，退行是向内寻求安稳。写零猫猫虫时，言夏的回应应该尽量少，动作要慢：递毯子、调灯光、不换姿势。耽美竹马关系的核心不在冲突，而在被允许放松。这也是这个设定能长期连载的原因。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第三则</span>
+          <h3>同居日常靠重复建立可信度</h3>
+          <p>一起睡、一起吃、一起在阳台晾衣服，这类细节需要反复出现才能形成生活感。重复不是重复叙事，而是每次加入一点变化：便签从一张变三张，沙发角落从空着变成固定床位。变化很小，但读者能感知到关系在向前。零猫猫虫设定最适合这种慢速推进。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第四则</span>
+          <h3>不要把外部世界写成敌人</h3>
+          <p>有些写法会让在外的一方显得敌对，好反衬家里的温柔。我们更倾向于让外部世界保持中性：客户会催稿，邻居只是好奇，雨天就是雨天。老攻在外当零猫猫虫的压力来自性格本身的克制，而非环境。这样零猫猫虫的松弛才不是逃开，而是回来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">读者问答</span>
+        <h2>关于这个标题与设定的常见疑问</h2>
+        <p>点击问题展开答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          零猫猫虫和一般的反差萌有什么区别？<span class="ic" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a"><p>一般的反差萌强调“意料之外的可爱”，零猫猫虫更强调“被允许的放松”。前者是表演，后者是退行。文中沈砚舟在外保持克制不是伪装，在家放下姿态也不是卖萌，而是同一种性格在安全环境里的自然延展。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          为什么反复强调耽美竹马这层关系？<span class="ic" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a"><p>因为熟悉感可以让大量细节省略解释。便签、拖鞋、阳台上的衬衫，这些在陌生人之间需要交代来龙去脉，在竹马关系里却能被直接读懂。省略掉的内容越多，日常质感就越真。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          名场面清单会持续更新吗？<span class="ic" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a"><p>会。目前按清晨、深夜、在外、在家四类归档，每次更新都会补充新条目，并保留旧的点赞与收藏状态。读者可以把自己观察到的相处细节提交进来，经整理后进入素材池，也会同步到连载时间轴。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          页面上的“复制链接”与“收藏”是做什么用的？<span class="ic" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a"><p>复制链接会把你正在看的名场面地址写进剪贴板，方便分享给同好；收藏是本地会话状态，用于记录你还想再读一遍的条目。点赞数字会随点击变化，刷新页面后恢复初始值。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          如何投稿自己写的零猫猫虫短篇？<span class="ic" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a"><p>在下方订阅区留下你的邮箱即可，我们会在整理日联系你。稿件建议围绕一个具体动作展开，比如递毯子、留灯、写便签，避免大段心理独白。短篇以 800 到 2000 字为宜，适合这类日常切片的篇幅。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 / 订阅 CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2>写下你的零猫猫虫日常</h2>
+          <p>留下邮箱，我们会把最近的短篇、名场面更新和共创邀约寄给你。如果你也见过那种在外沉默、回家黏人的身影，欢迎把它交给我们整理成线索。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="ctaForm" novalidate>
+            <input type="email" id="ctaEmail" placeholder="你的邮箱，例如 cat@example.com" aria-label="订阅邮箱">
+            <button type="submit">提交投稿意向</button>
+          </form>
+          <p class="form-hint" id="ctaHint" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>老攻在外当零猫猫虫</h4>
+        <p style="font-size:.88rem;">一个关于耽美竹马同居日常的记录站点，把零猫猫虫的设定整理成可翻阅的日常档案。所有场景均为创作，欢迎同好交流。</p>
+      </div>
+      <div>
+        <h4>站内栏目</h4>
+        <ul>
+          <li><a href="#intro">设定缘起</a></li>
+          <li><a href="#roles">角色档案</a></li>
+          <li><a href="#scenes">名场面</a></li>
+          <li><a href="#timeline">连载时间轴</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#notes">双人笔记</a></li>
+          <li><a href="#faq">读者问答</a></li>
+          <li><a href="#scenes">清晨与深夜切片</a></li>
+          <li><a href="#roles">在外与在家形态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#faq">收藏与分享帮助</a></li>
+          <li><a href="#top" id="footerCopy">复制站点链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 零猫猫虫日常档案 · 老攻在外当零猫猫虫</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var scenes = document.querySelectorAll('.scene');
+  var emptyTip = document.getElementById('sceneEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    scenes.forEach(function(s){
+      var cats = s.getAttribute('data-cat') || '';
+      var text = (s.getAttribute('data-text') || '') + ' ' + s.textContent.toLowerCase();
+      var catOk = (activeFilter === 'all') || cats.indexOf(activeFilter) > -1;
+      var qOk = !q || text.toLowerCase().indexOf(q) > -1;
+      var show = catOk && qOk;
+      s.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); x.setAttribute('aria-selected','false'); });
+      c.classList.add('active');
+      c.setAttribute('aria-selected','true');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 3. 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      applyFilter();
+      document.getElementById('scenes').scrollIntoView({behavior:'smooth'});
+    }
+  });
+
+  /* 4. 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('.scene').forEach(function(scene){
+    var likeBtn = scene.querySelector('.like');
+    var saveBtn = scene.querySelector('.save');
+    var copyBtn = scene.querySelector('.copy');
+    var numEl = likeBtn.querySelector('.n');
+
+    likeBtn.addEventListener('click', function(){
+      var num = parseInt(numEl.textContent, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = num - 1;
+      }else{
+        likeBtn.classList.add('liked');
+        numEl.textContent = num + 1;
+        toast('已点赞，这条名场面被记下了');
+      }
+    });
+
+    saveBtn.addEventListener('click', function(){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        toast('已收藏，稍后可以回来再看');
+      }
+    });
+
+    copyBtn.addEventListener('click', function(){
+      var title = scene.querySelector('h3').textContent.trim();
+      var url = location.href.split('#')[0] + '#scenes';
+      var payload = title + ' - ' + url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(payload).then(function(){
+          toast('链接已复制：' + title);
+        }).catch(function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = payload;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); toast('链接已复制：' + title); }
+        catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 5. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 6. 订阅/投稿表单前端反馈 */
+  var form = document.getElementById('ctaForm');
+  var hint = document.getElementById('ctaHint');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('ctaEmail').value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      hint.textContent = '邮箱格式好像不对，请再检查一下。';
+      hint.style.color = '#ffd18a';
+      return;
+    }
+    hint.textContent = '已收到，我们会在整理日联系 ' + email + '。';
+    hint.style.color = '#b8f2c4';
+    form.reset();
+    toast('投稿意向已提交');
+  });
+
+  /* 7. 回到顶部 + 显示/隐藏 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 8. 页脚复制站点链接 */
+  var footerCopy = document.getElementById('footerCopy');
+  footerCopy.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('站点链接已复制');
+      }).catch(function(){ toast('复制失败，请手动复制'); });
+    }else{
+      toast('站点链接：' + url);
+    }
+  });
+
+  /* 9. 导航高亮（滚动联动） */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var idx = sections.indexOf(en.target);
+          if(idx > -1){
+            navLinks.forEach(function(a){ a.classList.remove('active'); });
+            navLinks[idx].classList.add('active');
+          }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(sec){ if(sec) io.observe(sec); });
+  }
+})();
+</script>
+</body>
+</html>
